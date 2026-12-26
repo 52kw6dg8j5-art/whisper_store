@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5ede7">
+<meta name="description" content="Whisper — thoughtful handmade crochet and hair accessories.">
+<link rel="icon" type="image/jpeg" href="assets/whisper-logo.jpeg">
+<title>Whisper — Handmade with love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement" data-en="A little something, made with love ♡" data-ar="تفاصيل صغيرة صُنعت بكل حب ♡">A little something, made with love ♡</div>
+<header class="header">
+  <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+  <a class="wordmark" href="#">Whisper<span>♡</span></a>
+  <div class="head-actions">
+    <button class="text-btn" id="langBtn">العربية</button>
+    <button class="icon-btn" id="cartBtn" aria-label="Cart">Bag <span id="cartCount">0</span></button>
+  </div>
+</header>
+<nav class="nav" id="nav">
+  <a href="#shop" data-en="Shop all" data-ar="تسوقي الكل">Shop all</a>
+  <a href="#crochet" data-en="Crochet" data-ar="كروشيه">Crochet</a>
+  <a href="#hair" data-en="Hair accessories" data-ar="إكسسوارات الشعر">Hair accessories</a>
+  <button class="text-btn" id="adminOpen" data-en="Store manager" data-ar="إدارة المتجر">Store manager</button>
+</nav>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow" data-en="HANDMADE • THOUGHTFUL • TIMELESS" data-ar="صناعة يدوية • بعناية • خالدة">HANDMADE • THOUGHTFUL • TIMELESS</p>
+    <h1 data-en="Little treasures,<br><em>made with love.</em>" data-ar="قطع صغيرة ثمينة،<br><em>صُنعت بحب.</em>">Little treasures,<br><em>made with love.</em></h1>
+    <p class="hero-sub" data-en="Soft details and thoughtful pieces, handmade just for you." data-ar="تفاصيل ناعمة وقطع مميزة، صُنعت يدوياً من أجلك.">Soft details and thoughtful pieces, handmade just for you.</p>
+    <a class="button dark" href="#shop" data-en="Explore the collection" data-ar="اكتشفي المجموعة">Explore the collection</a>
+  </div>
+  <div class="hero-art"><img class="brand-logo" src="assets/whisper-logo.jpeg" alt="Whisper logo"></div>
+</section>
+<section class="intro" id="shop"><p class="eyebrow" data-en="MADE SLOWLY, LOVED FOREVER" data-ar="صُنعت بتأنٍ، لتُحب طويلاً">MADE SLOWLY, LOVED FOREVER</p><h2 data-en="Find your little favourite" data-ar="اعثري على قطعتك المفضلة">Find your little favourite</h2><p data-en="One-of-a-kind handmade pieces for everyday moments." data-ar="قطع يدوية مميزة للحظاتك اليومية.">One-of-a-kind handmade pieces for everyday moments.</p></section>
+<section class="collection" id="crochet"><div class="section-head"><div><p class="eyebrow">01 / COLLECTION</p><h2 data-en="The crochet edit" data-ar="مجموعة الكروشيه">The crochet edit</h2></div><span data-en="Soft stitches, lovely things" data-ar="غرز ناعمة، وقطع جميلة">Soft stitches, lovely things</span></div><div class="products" id="crochetProducts"></div></section>
+<section class="collection" id="hair"><div class="section-head"><div><p class="eyebrow">02 / COLLECTION</p><h2 data-en="Hair, adorned" data-ar="زينة الشعر">Hair, adorned</h2></div><span data-en="A bow makes everything sweeter" data-ar="فيونكة تضيف لمسة حلوة لكل شيء">A bow makes everything sweeter</span></div><div class="products" id="hairProducts"></div></section>
+<section class="note"><div class="note-mark">✳</div><p class="eyebrow" data-en="A NOTE FROM WHISPER" data-ar="رسالة من ويسبر">A NOTE FROM WHISPER</p><h2 data-en="Made by hand.<br>Kept close to heart." data-ar="صُنعت باليد.<br>وبقيت قريبة للقلب.">Made by hand.<br>Kept close to heart.</h2></section>
+</main>
+<footer><a class="wordmark" href="#">Whisper<span>♡</span></a><p data-en="Handmade with love, in every little detail." data-ar="صناعة يدوية بكل حب، في كل تفصيلة صغيرة.">Handmade with love, in every little detail.</p><small>© <span id="year"></span> Whisper</small></footer>
+
+<div class="overlay" id="cartOverlay"><div class="drawer"><div class="drawer-head"><h2 data-en="Your bag" data-ar="سلتك">Your bag</h2><button class="close" data-close="cartOverlay">×</button></div><div id="cartItems"></div><div class="cart-total"><span data-en="Subtotal" data-ar="المجموع">Subtotal</span><strong id="subtotal">AED 0.00</strong></div><button class="button dark full" id="checkoutBtn" data-en="Continue to checkout" data-ar="متابعة لإتمام الطلب">Continue to checkout</button></div></div>
+<div class="overlay" id="checkoutOverlay"><div class="modal"><div class="drawer-head"><h2 data-en="Checkout" data-ar="إتمام الطلب">Checkout</h2><button class="close" data-close="checkoutOverlay">×</button></div><form id="checkoutForm"><label><span data-en="Full name" data-ar="الاسم الكامل">Full name</span><input name="name" required></label><label><span data-en="Phone number" data-ar="رقم الهاتف">Phone number</span><input name="phone" type="tel" required></label><label><span data-en="Delivery address" data-ar="عنوان التوصيل">Delivery address</span><textarea name="address" required rows="2"></textarea></label><label><span data-en="Payment method" data-ar="طريقة الدفع">Payment method</span><select name="payment"><option value="cod">Cash on delivery / الدفع عند الاستلام</option><option value="bank">Bank transfer / تحويل بنكي</option><option value="card">Card / بطاقة بنكية (needs payment provider)</option></select></label><p class="hint" data-en="Card payments are not active until a payment provider is connected. Bank transfer details can be added in Store manager." data-ar="الدفع بالبطاقة غير مفعّل حتى ربط بوابة دفع. يمكن إضافة بيانات التحويل من لوحة الإدارة.">Card payments are not active until a payment provider is connected. Bank transfer details can be added in Store manager.</p><button class="button dark full" type="submit" data-en="Place order" data-ar="تأكيد الطلب">Place order</button></form></div></div>
+<div class="overlay" id="adminOverlay"><div class="modal wide"><div class="drawer-head"><div><p class="eyebrow">WHISPER / ADMIN</p><h2 data-en="Store manager" data-ar="إدارة المتجر">Store manager</h2></div><button class="close" data-close="adminOverlay">×</button></div><div class="notice"><strong>Preview manager</strong> — products and orders are saved only in this browser for now. This is not yet a secure, shared admin system.</div><div class="admin-tabs"><button class="tab active" data-tab="productsTab" data-en="Products" data-ar="المنتجات">Products</button><button class="tab" data-tab="ordersTab" data-en="Orders" data-ar="الطلبات">Orders</button><button class="tab" data-tab="settingsTab" data-en="Settings" data-ar="الإعدادات">Settings</button></div>
+<div id="productsTab" class="tab-panel"><form id="productForm" class="product-form"><input type="hidden" name="id"><label><span data-en="Product name (English)" data-ar="اسم المنتج (إنجليزي)">Product name (English)</span><input name="nameEn" required></label><label><span data-en="Product name (Arabic)" data-ar="اسم المنتج (عربي)">Product name (Arabic)</span><input name="nameAr" required></label><label><span data-en="Price (AED)" data-ar="السعر (درهم)">Price (AED)</span><input name="price" type="number" min="0" step=".01" required></label><label><span data-en="Category" data-ar="القسم">Category</span><select name="category"><option value="crochet">Crochet / كروشيه</option><option value="hair">Hair accessories / إكسسوارات الشعر</option></select></label><label class="span2"><span data-en="Photo URL (optional)" data-ar="رابط الصورة (اختياري)">Photo URL (optional)</span><input name="image" type="url" placeholder="https://..."></label><label class="span2"><span data-en="Description" data-ar="الوصف">Description</span><textarea name="desc" rows="2"></textarea></label><div class="span2 form-actions"><button class="button dark" type="submit" data-en="Save product" data-ar="حفظ المنتج">Save product</button><button class="button light" type="reset" id="cancelEdit" data-en="Clear" data-ar="مسح">Clear</button></div></form><div id="adminProducts"></div></div>
+<div id="ordersTab" class="tab-panel hidden"><div id="adminOrders"></div></div>
+<div id="settingsTab" class="tab-panel hidden"><label><span data-en="Bank transfer instructions" data-ar="تعليمات التحويل البنكي">Bank transfer instructions</span><textarea id="bankInfo" rows="4" placeholder="Add your bank name and transfer instructions"></textarea></label><button class="button dark" id="saveSettings" data-en="Save settings" data-ar="حفظ الإعدادات">Save settings</button><p class="hint">Do not enter card details here. Connect a payment provider separately before accepting card payments.</p></div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

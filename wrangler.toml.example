@@ -1,0 +1,10 @@
+# Starter configuration for a future Cloudflare Pages/Workers backend.
+# Not active in the static upload flow.
+name = "whisper-store"
+compatibility_date = "2026-12-25"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "whisper-store-db"
+database_id = "REPLACE_WITH_DATABASE_ID"
+migrations_dir = "migrations"
