@@ -1,0 +1,4 @@
+migrations/
+functions/
+*.sql
+*.example
